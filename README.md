@@ -20,5 +20,3 @@ Repository latihan Git dan GitHub untuk mata kuliah PTIK.
 
 \- Target: memahami add, commit, log, dan push
 
-
-
